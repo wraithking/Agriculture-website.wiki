@@ -16,7 +16,7 @@ Sveicināti Agro Kultūras Lapu Izstrādes Wiki! Šeit atrodas nepieciešamā in
 
 Jebkāda veida palīdzība, problēmu ziņojumi vai uzlabojumu priekšlikumi ir ļoti laipni gaidīti. Lūdzu, iepazīstieties ar izmainās pieteikšanas  norādēm un palīdzības sniegšanas iespējām:
 
-- [Izmaiņu pieteikšanas norādes](contribution-guidelines.md): Šī lapa satur norādes par to, kā ieguldīt projektā, izmantojot "Pull Request" funkcionalitāti.
+- [Izmaiņu pieteikšanas norādes](Izmai%C5%86u-pieteik%C5%A1anas--norades): Šī lapa satur norādes par to, kā ieguldīt projektā, izmantojot "Pull Request" funkcionalitāti.
 - [Palīdzības pieprasījumi](Pal%C4%ABdz%C4%ABbas-piepras%C4%ABjumi): Šī lapa piedāvā sagatavotas veidlapas, kas jums var palīdzēt strukturēt un iesniegt palīdzības pieprasījumus.
 
 ## Licences
