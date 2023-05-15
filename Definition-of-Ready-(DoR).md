@@ -1,4 +1,3 @@
-# Definition of Ready (DoR)
 1. Projekta mērķi ir definēti un saprotami.
 2. Nepieciešamās resursu un tehniskās prasības ir nodrošinātas.
 3. Dizaina vadlīnijas un stila norādes ir pieejamas.
