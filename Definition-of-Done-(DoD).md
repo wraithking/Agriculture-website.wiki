@@ -1,4 +1,3 @@
-# Definition of Done (DoD)
 1. HTML un CSS kodi ir izveidoti un pārbaudīti visos galvenajos pārlūkprogrammu un ierīču veidos, lai nodrošinātu pilnīgu atbalstu.
 2. Lapas ir pilnībā pielāgotas latviešu valodai un atbilstu uzdevuma prasībām.
 3. Iepriekš noteiktie stila noformējuma standarti ir ievēroti un lapas izskats ir konsistenti visās tās daļās.
