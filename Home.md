@@ -4,7 +4,7 @@ Sveicināti Agro Kultūras Lapu Izstrādes Wiki! Šeit atrodas nepieciešamā in
 
 - [Definition of Ready (DoR)](Definition-of-Ready-(DoR)): Šī lapa apraksta projekta "Definition of Ready", kas satur nosacījumus, kas jāizpilda, lai uzskatītu uzdevumu par gatavu darbam.
 - [Definition of Done (DoD)](Definition-of-Done-(DoD)): Šī lapa apraksta projekta "Definition of Done", kas satur nosacījumus, kas jāizpilda, lai uzdevums tiktu uzskatīts par pabeigtu.
-- [Acceptance criteria (AC)](Acceptance criteria (AC)): Šī lapa apraksta projekta "Acceptance criteria", kas satur akceptēšanas kritērijos definē, kāds rezultāts tiek sagaidīts uzdevuma.
+- [Acceptance criteria (AC)](Acceptance-criteria-(AC)): Šī lapa apraksta projekta "Acceptance criteria", kāds rezultāts tiek sagaidīts uzdevuma lai novērtētu, vai uzdevums ir izpildīts
 
 
 ## Dokumentācija
