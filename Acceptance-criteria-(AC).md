@@ -1,6 +1,6 @@
 Akceptēšanas kritēriji ir unikāli katram uzdevumam. 
 Akceptēšanas kritērijos definē, kāds rezultāts tiek sagaidīts uzdevuma. 
-AC izmanto, lai novērtētu, vai uzdevums [user story] ir izpildīts.
+AC izmanto, lai novērtētu, vai uzdevums [precīzāk - user story] ir izpildīts.
 
 Piemēri:
 
